@@ -6,7 +6,7 @@
   // Required
   head([
     'title' =>'Tamil New Typewriter Keyboard for Keyman',
-    'description' => 'Free and open source Tamil keyboard layouts for Windows, macOS, Linux, Android, iOS and web. Popularly used in eKalappai, this keyboard follows the standard Tamil typewriter layout',
+    'description' => 'Free and open source Tamil keyboard layouts for Windows, Mac, Linux, Android, iOS and web. Popularly used in eKalappai, this keyboard follows the standard Tamil typewriter layout',
     'css' => ['template.css','index.css'],
     'showMenu' => true
   ]);
@@ -51,15 +51,15 @@
     </div>
   </div>
   <div class="download-cta-big mac" id="cta-big-mac">
-    <h3>Tamil New Typewriter Keyman for macOS</h3>
+    <h3>Tamil New Typewriter Keyman for Mac</h3>
     <p>
-      Type in Tamil in all your favourite software applications for macOS. Download <a href="../../../../mac/">Keyman
-      for macOS</a> first
+      Type in Tamil in all your favourite software applications for Mac. Download <a href="../../../../mac/">Keyman
+      for Mac</a> first
     </p>
     <div class="download-cta-button">
       <h4>Download Now</h4>
     </div>
-    <a class="download-cta-more" href="../../../../mac/">Learn more about Keyman for macOS</a>
+    <a class="download-cta-more" href="../../../../mac/">Learn more about Keyman for Mac</a>
   </div>
   <div class="download-cta-big iPhone" id="cta-big-iPhone">
     <h3>Tamil Keyman for iPhone</h3>

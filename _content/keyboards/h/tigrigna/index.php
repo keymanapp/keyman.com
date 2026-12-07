@@ -6,14 +6,14 @@
   // Required
   head([
     'title' =>'Tigrigna (Ethiopia) Keyboards for Keyman',
-    'description' => 'Free and open source Tigrigna (Ethiopia) keyboard layouts for Windows, macOS, Linux, Android, iOS and web',
+    'description' => 'Free and open source Tigrigna (Ethiopia) keyboard layouts for Windows, Mac, Linux, Android, iOS and web',
     'css' => ['template.css','index.css'],
     'showMenu' => true
   ]);
 ?>
 <h1 class="red underline large">Tigrigna (Ethiopia) Keyboards for Keyman<span lang="ti" class="lang-example large"></span></h1>
 <p>
-    Type in Tigrigna on iPhone, iPad, Windows, macOS, Linux, and Android. Our Tigrigna keyboards works with Microsoft Word, Photoshop, Facebook, Twitter, email and thousands of other applications.
+    Type in Tigrigna on iPhone, iPad, Windows, Mac, Linux, and Android. Our Tigrigna keyboards works with Microsoft Word, Photoshop, Facebook, Twitter, email and thousands of other applications.
 </p>
 <p>
   <a href="eritrean">Click here</a> for Tigirigna (Eritrea)
@@ -63,15 +63,15 @@
     </p>
   </div>
   <div class="download-cta-big mac" id="cta-big-mac">
-    <h3>Tigrigna Keyman for macOS</h3>
+    <h3>Tigrigna Keyman for Mac</h3>
     <p>
-      Type in Tigrigna in all your favourite software applications for macOS. Download <a href="../../../mac/">Keyman
-      for macOS</a> first
+      Type in Tigrigna in all your favourite software applications for Mac. Download <a href="../../../mac/">Keyman
+      for Mac</a> first
     </p>
     <div class="download-cta-button">
       <h4>Download Now</h4>
     </div>
-    <a class="download-cta-more" href="../../../mac/">Learn more about Keyman for macOS</a>
+    <a class="download-cta-more" href="../../../mac/">Learn more about Keyman for Mac</a>
   </div>
 
   <div class="download-cta-big" id="cta-big-Web">

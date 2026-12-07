@@ -45,7 +45,7 @@
   <br/><br/>
   <a href="../engine">Keyman Engine for Windows</a>
   <br/>
-  <a href="../engine">Keyman Engine for macOS</a>
+  <a href="../engine">Keyman Engine for Mac</a>
   <br/>
   <a href="../engine">Keyman Engine for iPhone and iPad</a>
   <br/>

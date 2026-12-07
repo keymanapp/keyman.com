@@ -17,7 +17,7 @@ return [
   "downloads_page_description" => "Downloads Estáveis do Keyman",
 
   # Get the latest
-  "get_the_latest" => 
+  "get_the_latest" =>
     "Obtenha a última versão do Keyman aqui. Estes são downloads independentes e não contêm layouts de teclado
     para sua língua. Veja também a %1\$s e a %2\$s.",
 
@@ -41,8 +41,8 @@ return [
   # Keyman for Windows
   "product_windows" => "Keyman para Windows",
 
-  # Keyman for macOS
-  "product_macos" => "Keyman para macOS",
+  # Keyman for Mac
+  "product_macos" => "Keyman para Mac",
 
   # Keyman for Android
   "product_android" => "Keyman para Android",

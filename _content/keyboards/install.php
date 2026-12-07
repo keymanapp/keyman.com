@@ -83,7 +83,7 @@
       self::WriteTitle();
 
       echo self::WriteWindowsBoxes();
-      echo self::WritemacOSBoxes();
+      echo self::WriteMacBoxes();
       echo self::WriteLinuxBoxes();
       echo self::WriteAndroidBoxes();
       echo self::WriteiOSBoxes();
@@ -145,7 +145,7 @@ END;
       return $result;
     }
 
-    protected static function WritemacOSBoxes() {
+    protected static function WriteMacBoxes() {
       global $_m_Keyboards_Install;
 
       $keyboard = self::$keyboard;
@@ -181,12 +181,12 @@ END;
       $result = <<<END
         <div class='download download-macos'>
           <div>
-            <p>{$_m_Keyboards_Install('platform_not_installed', 'Keyman for macOS')}</p>
+            <p>{$_m_Keyboards_Install('platform_not_installed', 'Keyman for Mac')}</p>
             <ol>
-              <li id='step1'><a href='$downloadKeymanUrl' title='{$_m_Keyboards_Install('download_keyman_title')}'>{$_m_Keyboards_Install('install_keyman', 'Keyman for macOS')}</a></li>
+              <li id='step1'><a href='$downloadKeymanUrl' title='{$_m_Keyboards_Install('download_keyman_title')}'>{$_m_Keyboards_Install('install_keyman', 'Keyman for Mac')}</a></li>
               <li id='step2'><a class='download-link binary-download' rel="nofollow" href='$downloadLink'>
                 <span>{$_m_Keyboards_Install('install_keyboard')}</span></a>
-                <div class='download-description'>{$_m_Keyboards_Install('downloads_keyboard_for_platform', $h['name'], 'macOS')}</div>
+                <div class='download-description'>{$_m_Keyboards_Install('downloads_keyboard_for_platform', $h['name'], 'Mac')}</div>
               </li>
             </ol>
             <ul>

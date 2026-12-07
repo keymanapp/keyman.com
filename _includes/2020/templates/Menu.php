@@ -152,7 +152,7 @@ END;
             <h3>Products</h3>
             <ul>
                 <li><a href="/<?=$fields->pageLocale?>/windows/">Keyman <?=$fields->stable_version?> for Windows</a></li>
-                <li><a href="/<?=$fields->pageLocale?>/mac/">Keyman <?=$fields->stable_version?> for macOS</a></li>
+                <li><a href="/<?=$fields->pageLocale?>/mac/">Keyman <?=$fields->stable_version?> for Mac</a></li>
                 <li><a href="/<?=$fields->pageLocale?>/linux/">Keyman <?=$fields->stable_version?> for Linux</a></li>
                 <li><a href="/<?=$fields->pageLocale?>/keymanweb/">KeymanWeb.com</a></li>
                 <li><a href="/<?=$fields->pageLocale?>/iphone-and-ipad/">Keyman <?=$fields->stable_version?> for iPhone and iPad</a></li>
@@ -282,7 +282,7 @@ END;
                         <h4>Core Products</h4>
                         <ul>
                             <li><a href="/<?=$fields->pageLocale?>/windows/">Keyman <?=$fields->stable_version?> for Windows</a></li>
-                            <li><a href="/<?=$fields->pageLocale?>/mac/">Keyman <?=$fields->stable_version?> for macOS</a></li>
+                            <li><a href="/<?=$fields->pageLocale?>/mac/">Keyman <?=$fields->stable_version?> for Mac</a></li>
                             <li><a href="/<?=$fields->pageLocale?>/linux/">Keyman <?=$fields->stable_version?> for Linux</a></li>
                             <li><a href="/<?=$fields->pageLocale?>/iphone-and-ipad/">Keyman <?=$fields->stable_version?> for iPhone and iPad</a></li>
                             <li><a href="/<?=$fields->pageLocale?>/android/">Keyman <?=$fields->stable_version?> for Android</a></li>
