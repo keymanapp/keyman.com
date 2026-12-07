@@ -6,7 +6,7 @@
 
   $head_options = [
     'title' =>'Cameroon Keyboards for Keyman',
-    'description' => 'Free and open source Cameroon keyboard layouts for Windows, macOS, Linux, Android, iOS and web. Available for QWERTY (US) and AZERTY (French) layouts.'
+    'description' => 'Free and open source Cameroon keyboard layouts for Windows, Mac, Linux, Android, iOS and web. Available for QWERTY (US) and AZERTY (French) layouts.'
   ];
 
   if($embed != 'none') {

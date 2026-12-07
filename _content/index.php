@@ -53,7 +53,7 @@ head([
         <div class='wrapper'>
             <p>
                 Keyman helps you type in over 2500 languages on
-                just about any device &mdash; Windows, macOS, Linux, iPhone, iPad, Android tablets and phones, and even instantly in your web browser.
+                just about any device &mdash; Windows, Mac, Linux, iPhone, iPad, Android tablets and phones, and even instantly in your web browser.
                 Keyman is completely <a href="free">free and open source</a>!
             </p>
         </div>
@@ -90,10 +90,10 @@ head([
             </div>
             <div class="product" id="product-mac">
                 <a href="mac">
-                    <img src="<?php echo cdn("img/icon-mac.png"); ?>" alt="macOS logo" />
-                    <h3>Keyman for macOS</h3>
+                    <img src="<?php echo cdn("img/icon-mac.png"); ?>" alt="Mac logo" />
+                    <h3>Keyman for Mac</h3>
                     <p>
-                        Type in your language in all your favourite software applications for macOS.
+                        Type in your language in all your favourite software applications for Mac.
                     </p>
                 </a>
             </div>

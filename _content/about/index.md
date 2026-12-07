@@ -16,7 +16,7 @@ Keyman already supports over 2,500 languages and more are contributed every
 week.
 
 Keyman was originally created in 1993 to type Lao on Windows. It  is available
-for many platforms, including [Windows](../windows/), [macOS](../mac/),
+for many platforms, including [Windows](../windows/), [Mac](../mac/),
 [iOS](../iphone-and-ipad/), [Android](../android/), [Linux](../linux/) and the
 [web](https://keymanweb.com).
 

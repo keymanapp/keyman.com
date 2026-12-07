@@ -17,7 +17,7 @@ return [
   "downloads_page_description" => "ការទាញយកជំនាន់ស្ថេរភាព​ Keyman",
 
   # Get the latest
-  "get_the_latest" => 
+  "get_the_latest" =>
     "យកជំនាន់ចុងក្រោយរបស់ ​Keyman​ នៅទីនេះ។ ទាំងនេះគឺជាការទាញយកកម្មវិធីឈរតែឯង និងមិនផ្ទុកប្លង់ក្ដារចុច    សម្រាប់ភាសារបស់អ្នក។ មើលបន្ថែម %1\$s និង %2\$s។",
 
   # Downloads pre-release page
@@ -40,8 +40,8 @@ return [
   # Keyman for Windows
   "product_windows" => "Keyman សម្រាប់ Windows",
 
-  # Keyman for macOS
-  "product_macos" => "Keyman សម្រាប់ macOS",
+  # Keyman for Mac
+  "product_macos" => "Keyman សម្រាប់ Mac",
 
   # Keyman for Android
   "product_android" => "Keyman សម្រាប់ Android",

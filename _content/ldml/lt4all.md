@@ -51,7 +51,7 @@ title: LT4All 2025 - CLDR Keyboards
 ## About Keyman
 
 * Free, open source software keyboard – MIT licensed
-* Windows, macOS, Linux, Android, iOS, and web
+* Windows, Mac, Linux, Android, iOS, and web
 
 ## How to start creating CLDR Keyboards
 

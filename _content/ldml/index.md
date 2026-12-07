@@ -37,7 +37,7 @@ member organizations including SIL Global.
 As was announced in the [March 2022][4] and [February 2023][5] roadmaps, the
 Keyman team has been working in anticipation of LDML support in Keyman and
 Keyman Developer.  Version 17.0 of Keyman includes support for LDML keyboards on
-desktop platforms - Windows, macOS, and Linux - and Keyman Developer 17.0
+desktop platforms - Windows, Mac, and Linux - and Keyman Developer 17.0
 includes support for compiling and validation LDML keyboards.
 
 Learn more about the LDML Keyboard initiative at the [CLDR Keyboard Working Group home page](https://cldr.unicode.org/index/keyboard-workgroup). An excerpt:

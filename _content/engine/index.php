@@ -29,14 +29,14 @@
   Please note: Keyman Engine for Windows is currently being redeveloped to streamline integration.
 </p>
 
-<h2 class="red underline">Keyman Engine for macOS</h2>
+<h2 class="red underline">Keyman Engine for Mac</h2>
 <p>
-  Keyman Engine for macOS allows you to build a keyboarding app for macOS, or integrate a sophisticated input method
-  layer into your existing macOS application.
+  Keyman Engine for Mac allows you to build a keyboarding app for Mac, or integrate a sophisticated input method
+  layer into your existing Mac application.
   <br/><br/>
   <a href='https://github.com/keymanapp/keyman/'>Get the source</a>
   <br/>
-  Please note: Keyman Engine for macOS is currently under development.
+  Please note: Keyman Engine for Mac is currently under development.
 </p>
 
 <h2 class="red underline">Keyman Engine for Web</h2>

@@ -6,7 +6,7 @@
 
   $head_options = [
     'title' =>'Tibetan Keyboards for Keyman',
-    'description' => 'Free and open source Tibetan keyboard layouts for Windows, macOS, Linux, Android, iOS and web',
+    'description' => 'Free and open source Tibetan keyboard layouts for Windows, Mac, Linux, Android, iOS and web',
   ];
 
   if($embed != 'none') {

@@ -23,7 +23,7 @@
   {
     const platformTitles = [
       'windows' => 'Windows',
-      'macos' => 'macOS',
+      'macos' => 'Mac',
       'linux' => 'Linux',
       'android' => 'Android',
       'ios' => 'iPhone and iPad',

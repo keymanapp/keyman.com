@@ -141,7 +141,7 @@
     <h3 class="red" id="desktop">For desktops</h3>
     <p>Keyman Developer <?php echo $stable_version_int; ?> supports every version of Windows since Windows 7.
         Run Keyman Developer in your Windows OS and build Keyman keyboards that work for your users on their systems.
-        These keyboards can also be run on macOS and Linux.</p>
+        These keyboards can also be run on Mac and Linux.</p>
     <br><br>
 
     <h3 class="red" id="mobile">For mobile devices</h3>

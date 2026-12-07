@@ -31,7 +31,7 @@
 <h2 class='red underline'>Keyman Developer Command Line Tools</h2>
 
 <p>
-  <code class="language-none">kmc</code> is a cross-platform command-line tool, running on Windows, Linux, and macOS, built in Node.js.
+  <code class="language-none">kmc</code> is a cross-platform command-line tool, running on Windows, Linux, and Mac, built in Node.js.
 </p>
 
 <p>
@@ -39,7 +39,7 @@
 </p>
 
 <p>
-  kmc is also available as an <a href="https://npmjs.com/@keymanapp/kmc" target="_blank">npm module</a> for Windows, macOS, and Linux developers (install <a href="https://nodejs.org/" target="_blank">Node.js</a> first):
+  kmc is also available as an <a href="https://npmjs.com/@keymanapp/kmc" target="_blank">npm module</a> for Windows, Mac, and Linux developers (install <a href="https://nodejs.org/" target="_blank">Node.js</a> first):
 </p>
 
 <pre class="language-bash code"><code>
