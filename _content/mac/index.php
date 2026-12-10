@@ -5,12 +5,12 @@
 
   // Required
   head([
-    'title' =>'Keyman ' . $stable_version . ' for macOS',
-    'description' => 'Keyman for macOS',
+    'title' =>'Keyman ' . $stable_version . ' for Mac',
+    'description' => 'Keyman for Mac',
     'css' => ['template.css','index.css','desktop.css','feature-grid.css'],
     'showMenu' => true,
     'banner' => [
-      'title' => 'Keyman for macOS<br/><span id="title-small">Type in your language</span>',
+      'title' => 'Keyman for Mac<br/><span id="title-small">Type in your language</span>',
       'button' => '<div id="banner-buttons"><a class="banner-button" href="download"><img src="'.cdn('img/download_button.png').'" /></a></div>',
       'image' => 'mac-osk-hebrew.png',
       'background' => 'water'
@@ -21,14 +21,14 @@
 
 ?>
 <br/>
-<h2 class="red underline">Introducing Keyman for macOS</h2>
+<h2 class="red underline">Introducing Keyman for Mac</h2>
 <p>
-    Keyman for macOS brings an extensive library of keyboards for over 2500 languages to macOS.
+    Keyman for Mac brings an extensive library of keyboards for over 2500 languages to Mac.
     You can even create your own custom keyboards with <a href="../developer/">Keyman Developer <?php echo $stable_version; ?></a> (a Windows product).
 </p>
 <p>
     Our unique virtual keyboard technology makes it easy to type in all your programs, including Microsoft Office,
-    Adobe Creative Suite, internet browsers and more, as well as supporting the latest version of macOS.
+    Adobe Creative Suite, internet browsers and more, as well as supporting the latest version of Mac.
 </p>
 <p class='center'>
     <a href="download"><img src="<?php echo cdn('img/download_button.png'); ?>" /></a>
@@ -37,19 +37,19 @@
 <?php
     if (betaTier()) {
 ?>
-        <p>Want to try the Keyman for macOS <?php echo $beta_version ?> Beta? <a href="../beta/">Learn more</a></p>
+        <p>Want to try the Keyman for Mac <?php echo $beta_version ?> Beta? <a href="../beta/">Learn more</a></p>
 <?php
     }
 ?>
 
 <p>
-    As with all Keyman products, Keyman for macOS is completely free. The feature grid below details what's available in the current version of Keyman for macOS:
+    As with all Keyman products, Keyman for Mac is completely free. The feature grid below details what's available in the current version of Keyman for Mac:
 </p>
 <table class='feature-grid'>
   <thead>
       <tr>
           <th>Feature</th>
-          <th>macOS Support</th>
+          <th>Mac Support</th>
       </tr>
   </thead>
   <tbody>
@@ -90,7 +90,7 @@
 
 <p class='center'><img src='<?= cdn('img/mac-configuration.png'); ?>' alt='Keyman Configuration' /></p>
 
-<h3>New in Keyman for macOS 18.0</h3>
+<h3>New in Keyman for Mac 18.0</h3>
 <ul>
   <li>Minimum supported version of macOS is 10.13 High Sierra.</li>
   <li>Improved handling of Option key and how it relates to Alt key in Keyman keyboards (#12458)</li>
@@ -101,11 +101,11 @@
 
 <h2 class="red underline">Frequently Asked Questions</h2>
 <p>
-    <span class="red">Q.</span> How do I install Keyman for macOS?
+    <span class="red">Q.</span> How do I install Keyman for Mac?
 </p>
 <p>
-    <span class="red">A.</span> Visit <a href='<?= KeymanHosts::Instance()->help_keyman_com ?>/products/mac/current-version/start/install-keyman'>Keyman for macOS help</a>
-    to learn how to install and start using Keyman on macOS.
+    <span class="red">A.</span> Visit <a href='<?= KeymanHosts::Instance()->help_keyman_com ?>/products/mac/current-version/start/install-keyman'>Keyman for Mac help</a>
+    to learn how to install and start using Keyman for Mac.
 </p>
 
 <br/>
@@ -118,11 +118,11 @@
 
 <br/>
 <p>
-    <span class="red">Q.</span> Will my existing Keyman for Windows keyboards work with Keyman for macOS?
+    <span class="red">Q.</span> Will my existing Keyman for Windows keyboards work with Keyman for Mac?
 </p>
 <p>
     <span class="red">A.</span> Most keyboards will work without change, and even without recompiling. A small subset of keyboards
-    require features which are not yet available in Keyman for macOS. These features will be progressively implemented. Keyman for macOS
+    require features which are not yet available in Keyman for Mac. These features will be progressively implemented. Keyman for Mac
     will inform you when you attempt to install a keyboard if it is using a currently unsupported feature.
 </p>
 

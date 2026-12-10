@@ -6,7 +6,7 @@
 
   $head_options = [
     'title' =>'IPA Keyboards for Keyman',
-    'description' => 'Free and open source IPA (International Phonetic Alphabet) keyboard layouts for Windows, macOS, Linux, Android, iOS and web'
+    'description' => 'Free and open source IPA (International Phonetic Alphabet) keyboard layouts for Windows, Mac, Linux, Android, iOS and web'
   ];
 
   if($embed != 'none') {
@@ -100,7 +100,7 @@
   <div id='info'>
     <h2 class="red">More Information</h2>
 
-    <p>These keyboards work with Keyman, the open source multilingual keyboard solution, on Windows, macOS, Linux, iPhone, iPad, Android and Web. All of these
+    <p>These keyboards work with Keyman, the open source multilingual keyboard solution, on Windows, Mac, Linux, iPhone, iPad, Android and Web. All of these
     keyboards are available for use completely free of charge.</p>
 
     <p>Keyman will automatically configure your computer or device to work with IPA.</p>

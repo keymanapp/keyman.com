@@ -21,7 +21,7 @@
   <br/><br/>
   <a href="../windows">Get Keyman for Windows</a>
   <br/>
-  <a href="../mac">Get Keyman for macOS</a>
+  <a href="../mac">Get Keyman for Mac</a>
   <br/>
   <a href="../web">Use keymanweb.com</a>
   <br/>

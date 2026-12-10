@@ -4,7 +4,7 @@
   // Required
   head([
     'title' =>'Garp Sinhala Keyboard for Keyman',
-    'description' => 'Free and open source Garp Sinhala keyboard layouts for Windows, macOS, Linux, Android, iOS and web. Phonetic keyboard for QWERTY layout',
+    'description' => 'Free and open source Garp Sinhala keyboard layouts for Windows, Mac, Linux, Android, iOS and web. Phonetic keyboard for QWERTY layout',
     'css' => ['template.css','index.css'],
     'showMenu' => true
   ]);
@@ -39,15 +39,15 @@
     </div>
   </div>
   <div class="download-cta-big mac" id="cta-big-mac">
-    <h3>Garp Sinhala Keyman for macOS</h3>
+    <h3>Garp Sinhala Keyman for Mac</h3>
     <p>
-      Type in Sinhala in all your favourite software applications for macOS. Download <a href="../../../../mac/">Keyman
-      for macOS</a> first
+      Type in Sinhala in all your favourite software applications for Mac. Download <a href="../../../../mac/">Keyman
+      for Mac</a> first
     </p>
     <div class="download-cta-button">
       <h4>Download Now</h4>
     </div>
-    <a class="download-cta-more" href="../../../../mac/">Learn more about Keyman for macOS</a>
+    <a class="download-cta-more" href="../../../../mac/">Learn more about Keyman for Mac</a>
   </div>
 </div>
 <div id="download-cta" data-language='si' data-keyboard='helabasauni'> <!-- TODO: use a better mobile version -->

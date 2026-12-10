@@ -6,7 +6,7 @@
 
   $head_options = [
     'title' =>'Classical Greek Keyboards for Keyman',
-    'description' => 'Free and open source Classical (Biblical) and Polytonic Greek keyboard layouts for Windows, macOS, Linux, Android, iOS and web.'
+    'description' => 'Free and open source Classical (Biblical) and Polytonic Greek keyboard layouts for Windows, Mac, Linux, Android, iOS and web.'
   ];
 
   if($embed != 'none') {

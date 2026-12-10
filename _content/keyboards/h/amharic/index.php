@@ -6,14 +6,14 @@
   // Required
   head([
     'title' =>'Amharic Keyboard for Keyman | አማርኛ ይጻፉ',
-    'description' => 'Free and open source Amharic and Ethiopic keyboard layouts for Windows, macOS, Linux, Android, iOS and web',
+    'description' => 'Free and open source Amharic and Ethiopic keyboard layouts for Windows, Mac, Linux, Android, iOS and web',
     'css' => ['template.css','index.css'],
     'showMenu' => true
   ]);
 ?>
 <h1 class="red underline large">Amharic Keyboard for Keyman | <span lang="am" class="lang-example large">አማርኛ ይጻፉ</span></h1>
 <p>
-  Type in Amharic on iPhone, iPad, Windows, macOS, Linux, and Android. Our Amharic keyboard works with Microsoft Word, Photoshop, Facebook, Twitter, email and thousands of other applications.
+  Type in Amharic on iPhone, iPad, Windows, Mac, Linux, and Android. Our Amharic keyboard works with Microsoft Word, Photoshop, Facebook, Twitter, email and thousands of other applications.
 </p>
 <img id="ezana-stone" style="height:488px" src="<?php echo cdn('img/ezana.jpg'); ?>" title="The Ezana Stone — Image Courtesy of A. Davey" />
 <div id="download-cta" data-language='am' data-keyboard='gff_amharic'>
@@ -45,15 +45,15 @@
     </div>
   </div>
   <div class="download-cta-big mac" id="cta-big-mac">
-    <h3>Amharic Keyman for macOS</h3>
+    <h3>Amharic Keyman for Mac</h3>
     <p>
-      Type in Amharic in all your favourite software applications for macOS. Download <a href="../../../mac/">Keyman
-      for macOS</a> first
+      Type in Amharic in all your favourite software applications for Mac. Download <a href="../../../mac/">Keyman
+      for Mac</a> first
     </p>
     <div class="download-cta-button">
       <h4>Download Now</h4>
     </div>
-    <a class="download-cta-more" href="../../../mac/">Learn more about Keyman for macOS</a>
+    <a class="download-cta-more" href="../../../mac/">Learn more about Keyman for Mac</a>
   </div>
   <div class="download-cta-big iPhone" id="cta-big-iPhone">
     <h3>Amharic Keyman for iPhone</h3>
