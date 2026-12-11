@@ -3,17 +3,17 @@
 
   namespace Keyman\Site\com\keyman;
 
-  use Keyman\Site\Common\KeymanSentry;
-
   require_once _KEYMANCOM_COMMON . '/KeymanSentry.php';
+  require_once _KEYMANCOM_COMMON . '/SiteEnvironment.php';
 
-  const SENTRY_DSN = 'https://44d5544d7c45466ba1928b9196faf67e@o1005580.ingest.sentry.io/5983516';
+  use Keyman\Site\Common\KeymanSentry;
+  use Keyman\Site\Common\SiteEnvironment;
 
   class KeymanComSentry {
     static function init() {
-      KeymanSentry::Init(SENTRY_DSN);
+      KeymanSentry::Init(SiteEnvironment::$SENTRY_DSN_KEYMAN_COM);
     }
     static function GetBrowserHTML() {
-      return KeymanSentry::GetBrowserHTML(SENTRY_DSN);
+      return KeymanSentry::GetBrowserHTML(SiteEnvironment::$SENTRY_DSN_KEYMAN_COM);
     }
   }
